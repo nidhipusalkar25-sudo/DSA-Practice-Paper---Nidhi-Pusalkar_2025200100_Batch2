@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=BubbleSort
+comment0.text=\r\n\ Program\ to\ implement\ Bubble\ Sort.\r\n\ Displays\ the\ array\ before\ sorting,\r\n\ after\ every\ swap,\ total\ swaps,\r\n\ and\ the\ final\ sorted\ array.\r\n\r\n\ @author\:\ Nidhi\ Pusalkar\r\n\ @UID\:\ 2025200100\r\n\ @Batch\:\ 2\r\n\ @Date\:\ 11/6/2026\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2
